@@ -63,14 +63,13 @@ toggled off again, so the momentary layers below can be held and released on top
 of it without leaving gaming mode. Left hand is the default layout with Space on
 the inner thumb and the game numpad (`L4`) on the middle thumb; the right hand
 is plain keys (no home-row mods) with Enter and Space swapped. The right middle
-thumb falls through to `L1`, but Lower (index 1) is masked by Game (index 3), so
-it does nothing while gaming.
+thumb also holds `L4`, which carries the arrow keys on the right home row.
 
 ```
  Tab    Q     W     E     R     T   │   Y     U     I     O     P    Bksp
  Ctrl   A     S     D     F     G   │   H     J     K     L     ;     '  
  Shft   Z     X     C     V     B   │   N     M     ,     .     /    Esc 
-                   Alt    L4   Spc  │  Ent    ▽    GUI 
+                   Alt    L4   Spc  │  Ent    L4   GUI 
 ```
 
 Enter gaming from Base: right thumb (`L1`), left middle thumb (`L5`), `Y`.
@@ -79,11 +78,13 @@ Leave it from Game: left middle thumb (`L4`), shift (`L5`), `Y`.
 ### Layer 4 — Game numpad (held from Game)
 
 Same numpad as Raise, one-handed. The shift position holds the Fn layer, which
-turns the numpad into F-keys in the same columns (7 8 9 becomes F7 F8 F9).
+turns the numpad into F-keys in the same columns (7 8 9 becomes F7 F8 F9). The
+right home row holds the arrow keys in the same positions as on Lower; either
+middle thumb on Game holds this layer.
 
 ```
   ▽     *     7     8     9     -   │   ▽     ▽     ▽     ▽     ▽     ▽  
-  ▽     /     4     5     6     +   │   ▽     ▽     ▽     ▽     ▽     ▽  
+  ▽     /     4     5     6     +   │   ←     ↓     ↑     →     ▽     ▽  
   L5    0     1     2     3     .   │   ▽     ▽     ▽     ▽     ▽     ▽  
                     ▽     ▽     ▽   │   ▽     ▽     ▽  
 ```

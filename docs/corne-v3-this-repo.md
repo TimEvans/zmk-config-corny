@@ -48,8 +48,8 @@ Defined in `config/corne.keymap`, indexed in file order:
 | 0 | `default_layer`     | (base) | Alphas + right-hand home-row mods. |
 | 1 | `lower_layer`       | hold right thumb, `&mo 1` (pos 40) | Symbols (left), nav + media (right). |
 | 2 | `raise_layer`       | hold left thumb, `&mo 2` (pos 37) | Numbers + math/bracket symbols. |
-| 3 | `gaming_layer`      | `&tog 3` on the fn layer (pos 6, the `Y` key) | Plain keys, Space on left inner thumb, `&mo 4` on left middle thumb. |
-| 4 | `game_numpad_layer` | hold left middle thumb from Game, `&mo 4` (pos 37) | One-handed numpad; `&mo 5` on the shift position (pos 24). |
+| 3 | `gaming_layer`      | `&tog 3` on the fn layer (pos 6, the `Y` key) | Plain keys, Space on left inner thumb, `&mo 4` on both middle thumbs. |
+| 4 | `game_numpad_layer` | hold either middle thumb from Game, `&mo 4` (pos 37 or 40) | One-handed numpad; `&mo 5` on the shift position (pos 24); arrow keys on the right home row (pos 18-21). |
 | 5 | `fn_layer`          | `&mo 5` (pos 37 on lower/raise, pos 40 on raise, pos 24 on game numpad) | F-keys, `&bootloader`, `&sys_reset`, `&bt BT_CLR`, `&tog 3`. |
 
 Each layer carries a `display-name` (`Base`, `Lower`, `Raise`, `Game`,
